@@ -1,6 +1,7 @@
 ## nodejs20.x 
 
-2023-12-08
+* 2023-12-08
+* ap-northeast-1
 
 ```json
 {
@@ -24,7 +25,7 @@
       "sec-ch-ua-mobile": "?0",
       "x-amzn-trace-id": "Root=1-6571e9e2-0d9b5a7c38c0669870544b4e",
       "sec-ch-ua-platform": "\"Windows\"",
-      "host": "kztgoxkajswzdelpuxrpi5nijm0cdwkh.lambda-url.ap-northeast-1.on.aws",
+      "host": "abcdefghijklmnopqrstuvwxyz123456.lambda-url.ap-northeast-1.on.aws",
       "upgrade-insecure-requests": "1",
       "accept-encoding": "gzip, deflate, br",
       "sec-fetch-dest": "document",
